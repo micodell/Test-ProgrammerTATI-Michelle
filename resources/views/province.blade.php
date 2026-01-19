@@ -18,7 +18,7 @@
 
                     <div class="w-full md:w-1/4">
                         <label class="block text-sm font-medium text-gray-700 mb-1">Kode (ID)</label>
-                        <input type="number" id="id" class="w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="Contoh: 31">
+                        <input type="text" inputmode="numeric" id="id" class="w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500" placeholder="Contoh: 31">
                     </div>
 
                     <div class="w-full md:w-2/4">

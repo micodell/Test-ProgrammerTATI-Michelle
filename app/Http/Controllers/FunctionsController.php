@@ -40,7 +40,7 @@ class FunctionsController extends Controller
             $predikat = $matrix[$perilaku][$hasil_kerja];
         }
 
-        return back()->with('hasil_predikat', $predikat);
+        return back()->with('hasil_predikat', [$predikat, $perilaku, $hasil_kerja]);
     }
 
     public function tools(Request $request)

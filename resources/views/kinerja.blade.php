@@ -37,10 +37,16 @@
 
                 @if(session('hasil_predikat'))
                     <div class="mt-8 border-t pt-6 text-center">
-                        <p class="text-sm text-gray-500">Hasil Predikat Anda:</p>
+                        <p class="text-sm text-gray-500">
+                            Hasil Predikat Anda untuk hasil kinerja 
+                            <span class="font-bold capitalize">{{ session('hasil_predikat.1') }}</span>
+                            dan perilaku 
+                            <span class="font-bold capitalize">{{ session('hasil_predikat.2') }}</span>
+                            adalah:
+                        </p>
                         
                         @php
-                            $res = session('hasil_predikat');
+                            $res = session('hasil_predikat.0');
                             $color = str_contains($res, 'Baik') ? 'text-green-600 bg-green-100' : 'text-red-600 bg-red-100';
                             if(str_contains($res, 'Butuh')) $color = 'text-yellow-600 bg-yellow-100';
                         @endphp
